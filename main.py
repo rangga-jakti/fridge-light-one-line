@@ -20,7 +20,15 @@ def validate(text):
         raise ValueError("entry must be 1 to 160 characters")
     if "\n" in text:
         raise ValueError("entry must be one line")
-    for detail in ("3 a.m.", "quality control", "cold fried chicken", "dog"):
+    # Brief elements: the hour, the mumbled excuse, the concrete
+    # leftover, who gets blamed, and the final turn.
+    for detail in (
+        "3 a.m.",
+        "quality control",
+        "cold fried chicken",
+        "dog",
+        "accomplice, not your alibi",
+    ):
         if detail not in text:
             raise ValueError(f"missing brief element: {detail}")
     return text
