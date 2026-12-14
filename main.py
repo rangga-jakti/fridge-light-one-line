@@ -1,18 +1,18 @@
 """Your Fridge Light Saw Everything at 3 A.M.
 
 Writes a single line (160 characters or fewer) to /output/entry.txt
-for the make.fun judge. The scene: the fridge light watches somebody
-eat the last slice of their sister's birthday cake at 3 a.m., mumble
-an excuse about rent, and prepare to blame the dog at breakfast.
-The frosting is the evidence.
+for the make.fun judge. The scene: at 3:12 a.m. the fridge light
+watches somebody finish their sister's birthday cake, mumble an
+excuse about emotional support calories, and frame the dog for
+breakfast. The frosting receipt is the evidence.
 """
 
 import os
 
 LINE = (
-    "3 a.m. You ate the last slice of your sister's birthday cake, "
-    "whispered 'she owes me rent,' and will blame the dog at "
-    "breakfast. I saw the frosting."
+    "3:12 a.m. You finished your sister's birthday cake, whispered "
+    "'emotional support calories,' and framed the dog for breakfast. "
+    "I keep the frosting receipt."
 )
 
 
@@ -24,11 +24,11 @@ def validate(text):
     # Brief elements: the hour, the concrete leftover, the mumbled
     # excuse, who gets blamed at breakfast, and the final turn.
     for detail in (
-        "3 a.m.",
+        "3:12 a.m.",
         "sister's birthday cake",
-        "she owes me rent",
-        "blame the dog at breakfast",
-        "I saw the frosting",
+        "emotional support calories",
+        "framed the dog for breakfast",
+        "frosting receipt",
     ):
         if detail not in text:
             raise ValueError(f"missing brief element: {detail}")
